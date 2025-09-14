@@ -11,7 +11,7 @@ export default defineConfig({
             fileName: (format) => `my-lib.${format}.js`,
         },
         rollupOptions: {
-            external: ["react", "react-dom"], // don't bundle React
+            external: ["react", "react-dom", "@emotion/react", "@emotion/styled"], // don't bundle React
             output: {
                 globals: {
                     react: "React",
